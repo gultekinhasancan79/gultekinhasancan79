@@ -30,7 +30,7 @@ Two small environments test whether a code patch restores the intended behavior:
 
 **Fleet AI (Feb–Jul 2026) — computer-use task authoring and QA review.** Authored and reviewed multi-step enterprise workflows, including NetSuite tasks. Inspected instructions, environment state, agent trajectories, and grading behavior to diagnose task, model, and evaluator failures.
 
-**Alignerr by Labelbox (2025–Oct 2026) — agentic coding evaluation.** Ran multi-turn sessions with paired coding models on open issues in open-source Python repositories, then scored the two outputs axis by axis with evidence cited from the code, tests, and diffs.
+**Alignerr by Labelbox (Apr 2025–Nov 2026) — agentic coding evaluation.** Ran multi-turn sessions with paired coding models on open issues in open-source Python repositories, then scored the two outputs axis by axis with evidence cited from the code, tests, and diffs.
 
 The projects here are independent public work samples; proprietary Fleet and Alignerr tasks and client data are excluded.
 
