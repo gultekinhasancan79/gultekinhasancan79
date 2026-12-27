@@ -20,19 +20,26 @@ An accounting environment where agents inspect business records, repair Beancoun
 
 Two small environments test whether a code patch restores the intended behavior: shared state across Python calls, and pagination that must follow the cursor even after a short page.
 
-33 visible tests + 22 held-out tests · nine verification gates per environment · isolated, pinned Docker execution · [v0.1.0 release](https://github.com/gultekinhasancan79/swe-rl-envs/releases/tag/v0.1.0)
+33 visible tests + 22 held-out tests · ten verification gates per environment, the last an out-of-process judge · isolated, pinned Docker execution
+
+[grader-audit](https://github.com/gultekinhasancan79/swe-rl-envs/tree/main/plugins/grader-audit) packages the attacks used on these verifiers as a Claude plugin, so you can run them against your own grader.
+
+[v0.1.0 release](https://github.com/gultekinhasancan79/swe-rl-envs/releases/tag/v0.1.0) (nine gates; gate 10 and grader-audit were added on main afterwards)
 
 ## Experience
 
-**Fleet AI — computer-use task authoring and QA review.** Authored and reviewed multi-step enterprise workflows, including NetSuite tasks. Inspected instructions, environment state, agent trajectories, and grading behavior to diagnose task, model, and evaluator failures.
+**Fleet AI (Feb–Jul 2026) — computer-use task authoring and QA review.** Authored and reviewed multi-step enterprise workflows, including NetSuite tasks. Inspected instructions, environment state, agent trajectories, and grading behavior to diagnose task, model, and evaluator failures.
 
-The projects here are independent public work samples; proprietary Fleet tasks and client data are excluded.
+**Alignerr by Labelbox (2025–Oct 2026) — agentic coding evaluation.** Ran multi-turn sessions with paired coding models on open issues in open-source Python repositories, then scored the two outputs axis by axis with evidence cited from the code, tests, and diffs.
 
-**Tools:** Python · SQL · Docker · Pytest · APIs · GitHub Actions
+The projects here are independent public work samples; proprietary Fleet and Alignerr tasks and client data are excluded.
+
+**Tools:** Python · TypeScript · SQL · PostgreSQL · Docker · Pytest · Playwright · Vitest · APIs · GitHub Actions
 
 **How I work:** I build with AI coding agents (Codex, Claude Code) under a [documented builder/reviewer workflow](https://github.com/gultekinhasancan79/beancount-ledger/blob/main/AGENTS.md); I set the design and approve every merge.
 
 ## Other work
 
+- Work-operations platform (private repository) — single-tenant platform for running a data-collection operation: projects, work assignments, and quality review of human-generated training data. Next.js, React, TypeScript, and PostgreSQL with row-level security; about 48k lines including Vitest and Playwright suites and 16 verification gates with mutation tests.
 - [Product analytics case study](https://github.com/gultekinhasancan79/product-analytics-case-study) — **synthetic-data case study** with 12,000 simulated signups, A/B analysis, executable SQL, and reproducible reports.
 - [MediaClean](https://github.com/gultekinhasancan79/MediaClean) — desktop media review with keyboard navigation and undo.
