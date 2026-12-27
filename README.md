@@ -12,7 +12,7 @@ An accounting environment where agents inspect business records, repair Beancoun
 
 - **Deterministic evaluation:** inspectable scoring criteria for task completion and the consistency of delivered artifacts.
 - **Environment engineering:** reproducible episode contracts, keyed task generation, and adversarial scorer tests, built on Prime Intellect's `verifiers`.
-- **Published research:** a fixed-panel study of four Mistral models (three open-weight) on six generated bank-reconciliation tasks, with 138 valid episodes across three episode-contract arms. The report states the measured version and limitations; no policy was trained in this study.
+- **Published research:** a fixed-panel study of four requested Mistral model names on six generated bank-reconciliation tasks, with 138 valid episodes across three episode-contract arms. Two of the four names may have been served by one model. The report states the measured version and limitations; no policy was trained in this study.
 
 [Try the local scorer](https://github.com/gultekinhasancan79/beancount-ledger#quickstart) · [Evaluation study](https://github.com/gultekinhasancan79/beancount-ledger/blob/main/reviews/arms_confirm1v4.md) · [Technical reference](https://github.com/gultekinhasancan79/beancount-ledger/blob/main/docs/REFERENCE.md) · [Replay recorded rollouts](https://huggingface.co/spaces/gultekinhasancan79/beancount-ledger-replay)
 
