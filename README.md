@@ -6,6 +6,8 @@ RL environments · tool-use and computer-use evaluation · coding-agent verifica
 
 **Open to remote contracts** · Türkiye (UTC+3) · 30+ hours/week · [Email](mailto:gultekinhasancan79@gmail.com) · [LinkedIn](https://www.linkedin.com/in/can79/) · [Hugging Face](https://huggingface.co/gultekinhasancan79)
 
+Both environments below are listed in [awesome-agent-rl-environments](https://github.com/V01dMur10c/awesome-agent-rl-environments), and beancount-ledger is public on [Prime Intellect's Environments Hub](https://app.primeintellect.ai/dashboard/environments/cangultekn/beancount-ledger).
+
 ## Start here: [beancount-ledger](https://github.com/gultekinhasancan79/beancount-ledger)
 
 An accounting environment where agents inspect business records, repair Beancount ledgers, and account for how customer payments are applied.
